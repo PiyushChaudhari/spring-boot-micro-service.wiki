@@ -1,7 +1,7 @@
  Create spring boot **eureka-server** project. <br>
 Add below dependencies in your project.
 
-`compile('org.springframework.cloud:spring-cloud-starter-netflix-eureka-server')` for eureka server implementation <br>
+`compile('org.springframework.cloud:spring-cloud-starter-netflix-eureka-server')` for eureka server <br>
 
 Set below property on [application.properties](https://github.com/PiyushChaudhari/spring-boot-micro-service/blob/master/src/main/java/eureka-server/src/main/resources/application.properties) <br>
 
