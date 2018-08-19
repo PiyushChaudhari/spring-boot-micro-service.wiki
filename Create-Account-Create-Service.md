@@ -1,36 +1,29 @@
- Create spring boot **notification-service** project as microservice. <br>
+ Create spring boot **account-create-service** project as microservice. <br>
 Add below dependencies in your project.
 
-`compile('org.springframework.boot:spring-boot-starter-freemarker')` for email templating <br>
-`compile('org.springframework.boot:spring-boot-starter-mail')` for send mail via Gmail <br>
+`compile('org.springframework.boot:spring-boot-starter-data-jpa')` for JPA data store <br>
+`runtime('mysql:mysql-connector-java')` for mysql connection <br>
 
-Set below property on [application.properties](https://github.com/PiyushChaudhari/spring-boot-micro-service/blob/master/src/main/java/notification-service/src/main/resources/application.properties)
+Set below property on [application.properties](https://github.com/PiyushChaudhari/spring-boot-micro-service/blob/master/src/main/java/account-create-service/src/main/resources/application.properties) <br>
 
-`spring.mail.protocol=smtp` <br>
-`spring.mail.host=smtp.gmail.com` <br>
-`spring.mail.port=587` <br>
-`spring.mail.username=set your gmail account id` <br>
-`spring.mail.password=set your gmail password` <br>
-`spring.mail.properties.mail.smtp.auth = true` <br>
-`spring.mail.properties.mail.smtp.starttls.enable = true` <br>
-`spring.mail.properties.mail.debug=true` <br>
+`spring.datasource.url=jdbc:mysql://localhost:3306/accountservicedb?createDatabaseIfNotExist=true` <br>
+`spring.datasource.username=root` <br>
+`spring.datasource.password=root` <br>
+`spring.datasource.driver-class-name=com.mysql.jdbc.Driver` <br>
+`spring.jpa.hibernate.ddl-auto=update` <br>
 
-**if authenticatin fails please go to https://myaccount.google.com/lesssecureapps and Allow less secure apps: ON** <br>
+Run spring boot **account-create-service**. It will be running on **8080** port. <br>
+To register user use below information: <br>
 
-Create template [welcom-template.ftl](https://github.com/PiyushChaudhari/spring-boot-micro-service/blob/master/src/main/java/notification-service/src/main/resources/templates/welcom-template.ftl) under **resources/templates** directory <br>
-
-Run spring boot **notification service**. It will be running on **8088** port. <br>
-To send email notification you need user below information: <br>
-
-**URL**: http://localhost:8088/notification/registration/welcome <br>
+**URL**: http://localhost:8080/registration/user/createAccount <br>
 **Method**: POST <br>
 **Content-Type**: application/json <br>
 **Body**:
 `{
-	"to":"piyu1812@yahoo.co.in",
-	"name":"Piyu",
-	"signature":"Notification Team",
-	"location":"Ahmedabad"
+	"firstName":"Piyush",
+	"lastName":"Chaudhari",
+	"email":"piyu181203@gmail.com",
+	"age":25
 }` <br>
 
 
