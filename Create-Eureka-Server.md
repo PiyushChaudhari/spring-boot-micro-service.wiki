@@ -10,3 +10,5 @@ Set below property on [application.properties](https://github.com/PiyushChaudhar
 `eureka.client.register-with-eureka=false` <br>
 `eureka.client.fetch-registry=false` <br>
 `eureka.client.serviceUrl.defaultZone=http://localhost:${server.port}/eureka/` <br>
+
+Now go to the **eureka-server** project main class [EurekaServerApplication.java](https://github.com/PiyushChaudhari/spring-boot-micro-service/blob/master/src/main/java/eureka-server/src/main/java/com/eureka/server/EurekaServerApplication.java) and add **@EnableEurekaServer** annotation <br>
