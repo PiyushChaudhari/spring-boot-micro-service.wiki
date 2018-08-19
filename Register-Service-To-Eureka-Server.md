@@ -15,7 +15,7 @@ Go to **account-create-service** and apply below change on [build.gradle](https:
 
 ***
 
-Add below dependencies in your project.
+Add below dependencies in your **account-create-service** project.
 
 `compile('org.springframework.cloud:spring-cloud-starter-netflix-eureka-client')` for service discovery <br>
 
