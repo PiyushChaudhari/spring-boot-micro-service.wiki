@@ -15,3 +15,4 @@ How to implement spring boot micro service. Pleases follow below step to impleme
      `java -jar -Dserver.port=8082 notification-service-0.0.1-SNAPSHOT.jar` <br>
      `java -jar -Dserver.port=8083 notification-service-0.0.1-SNAPSHOT.jar` <br>     
  1.  Run zuul gateway http://Dynamic IP ADDRESS:8762
+ 1.  Check Account Create Service,Notification Service, zuul gateway are registered with Eureka Server or not.
