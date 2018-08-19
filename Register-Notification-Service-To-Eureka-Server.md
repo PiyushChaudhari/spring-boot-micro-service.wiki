@@ -33,4 +33,4 @@ Set below property on [application.properties](https://github.com/PiyushChaudhar
 `ribbon.eureka.enabled=true`<br>
 
 
-Go to mail class of **account-create-service** [NotificationServiceApplication.java](https://github.com/PiyushChaudhari/spring-boot-micro-service/blob/master/src/main/java/notification-service/src/main/java/com/notification/service/NotificationServiceApplication.java) and add **@EnableDiscoveryClient** annotation <br>
+Go to mail class of **notification-service** [NotificationServiceApplication.java](https://github.com/PiyushChaudhari/spring-boot-micro-service/blob/master/src/main/java/notification-service/src/main/java/com/notification/service/NotificationServiceApplication.java) and add **@EnableDiscoveryClient** annotation <br>
