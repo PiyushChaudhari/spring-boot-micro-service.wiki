@@ -4,7 +4,7 @@ Add below dependencies in your project.
 `compile('org.springframework.boot:spring-boot-starter-freemarker')` for email templating <br>
 `compile('org.springframework.boot:spring-boot-starter-mail')` for send mail via Gmail <br>
 
-Set below property on [application.properties](https://github.com/PiyushChaudhari/spring-boot-micro-service/tree/master/src/main/java/notification-service/src/main/resources)
+Set below property on [application.properties](https://github.com/PiyushChaudhari/spring-boot-micro-service/blob/master/src/main/java/notification-service/src/main/resources/application.properties)
 
 `spring.mail.protocol=smtp` <br>
 `spring.mail.host=smtp.gmail.com` <br>
@@ -14,3 +14,5 @@ Set below property on [application.properties](https://github.com/PiyushChaudhar
 `spring.mail.properties.mail.smtp.auth = true` <br>
 `spring.mail.properties.mail.smtp.starttls.enable = true` <br>
 `spring.mail.properties.mail.debug=true` <br>
+
+Create template [welcom-template.ftl](https://github.com/PiyushChaudhari/spring-boot-micro-service/blob/master/src/main/java/notification-service/src/main/resources/templates/welcom-template.ftl) under **resources/templates** directory
