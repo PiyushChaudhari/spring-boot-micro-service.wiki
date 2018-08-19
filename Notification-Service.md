@@ -2,4 +2,15 @@ Create spring boot **notification-service** project as microservice. <br>
 Add below dependencies in your project.
 
 `compile('org.springframework.boot:spring-boot-starter-freemarker')` for email templating <br>
-`compile('org.springframework.boot:spring-boot-starter-mail')` for send mail via Gmail
+`compile('org.springframework.boot:spring-boot-starter-mail')` for send mail via Gmail <br>
+
+Set below property on [application.properties](https://github.com/PiyushChaudhari/spring-boot-micro-service/tree/master/src/main/java/notification-service/src/main/resources)
+
+`spring.mail.protocol=smtp` <br>
+`spring.mail.host=smtp.gmail.com` <br>
+`spring.mail.port=587` <br>
+`spring.mail.username=set your gmail account id` <br>
+`spring.mail.password=set your gmail password` <br>
+`spring.mail.properties.mail.smtp.auth = true` <br>
+`spring.mail.properties.mail.smtp.starttls.enable = true` <br>
+`spring.mail.properties.mail.debug=true` <br>
