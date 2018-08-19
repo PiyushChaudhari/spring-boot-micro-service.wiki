@@ -30,3 +30,5 @@ Set below property on [application.properties](https://github.com/PiyushChaudhar
 `ribbon.eureka.enabled=true` <br>
 
 `hystrix.command.default.execution.isolation.thread.timeoutInMilliseconds=600000` <br>
+
+Go to mail class of **zuul-gateway** [ZuulGatewayApplication.java](https://github.com/PiyushChaudhari/spring-boot-micro-service/blob/master/src/main/java/zuul-gateway/src/main/java/com/gateway/zuul/ZuulGatewayApplication.java) and add **@EnableDiscoveryClient** and **@EnableDiscoveryClient** annotation <br>
