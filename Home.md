@@ -7,4 +7,4 @@ How to implement spring boot micro service. Pleases follow below step to impleme
  1.  [Register notification service to eureka server](../wiki/Register-Notification-Service-To-Eureka-Server)
  1.  [Create zuul gateway](../wiki/Create-Zuul-Gateway)
  1.  [Call notification service from account create service](../wiki/Call-Notification-Service-From-Account-Create-Service)
- 1.  [Run Eureka Server](http://localhost:8761)
+ 1.  Run Eureka Server http://localhost:8761
