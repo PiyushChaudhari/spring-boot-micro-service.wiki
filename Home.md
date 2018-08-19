@@ -11,4 +11,6 @@ How to implement spring boot micro service. Pleases follow below step to impleme
  1.  Run Account Create Service with multiple instance as below: <br>
      `java -jar -Dserver.port=8080 account-create-service-0.0.1-SNAPSHOT.jar` <br>
      `java -jar -Dserver.port=8081 account-create-service-0.0.1-SNAPSHOT.jar` <br>
-     
+ 1.  Run Notification Service with multiple instance as below: <br>
+     `java -jar -Dserver.port=8082 notification-service-0.0.1-SNAPSHOT.jar` <br>
+     `java -jar -Dserver.port=8083 notification-service-0.0.1-SNAPSHOT.jar` <br>     
