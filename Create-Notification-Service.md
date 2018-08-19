@@ -15,6 +15,8 @@ Set below property on [application.properties](https://github.com/PiyushChaudhar
 `spring.mail.properties.mail.smtp.starttls.enable = true` <br>
 `spring.mail.properties.mail.debug=true` <br>
 
+**if authenticatin fails please go to https://myaccount.google.com/lesssecureapps and Allow less secure apps: ON** <br>
+
 Create template [welcom-template.ftl](https://github.com/PiyushChaudhari/spring-boot-micro-service/blob/master/src/main/java/notification-service/src/main/resources/templates/welcom-template.ftl) under **resources/templates** directory <br>
 
 Run spring boot **notification service**. It will be running on **8088** port. <br>
