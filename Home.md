@@ -26,5 +26,6 @@ How to implement spring boot micro service. Pleases follow below step to impleme
 	"firstName":"Piyush",
 	"lastName":"Chaudhari",
 	"email":"piyu181203@gmail.com",
+	"password":"XXX",
 	"age":25
     }` <br>
