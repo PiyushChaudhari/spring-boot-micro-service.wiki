@@ -23,6 +23,7 @@ To register user use below information: <br>
 	"firstName":"Piyush",
 	"lastName":"Chaudhari",
 	"email":"piyu181203@gmail.com",
+	"password":"XXX",
 	"age":25
 }` <br>
 
