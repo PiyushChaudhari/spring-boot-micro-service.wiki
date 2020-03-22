@@ -33,3 +33,8 @@ To send email notification you need user below information: <br>
 	"location":"Ahmedabad"
 }` <br>
 
+```javascript
+function test() {
+ alert("look ma’, no spaces");
+}
+```
