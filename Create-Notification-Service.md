@@ -38,5 +38,3 @@ function test() {
  alert("look ma’, no spaces");
 }
 ```
-
-<a href="javascript:test()">My link</a>
