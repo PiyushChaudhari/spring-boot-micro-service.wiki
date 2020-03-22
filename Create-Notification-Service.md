@@ -33,5 +33,10 @@ To send email notification you need user below information: <br>
 	"location":"Ahmedabad"
 }` <br>
 
+```javascript
+var s = "JavaScript syntax highlighting";
+alert(s);
+```
+
 
 
