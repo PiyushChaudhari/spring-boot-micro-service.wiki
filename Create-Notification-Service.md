@@ -1,3 +1,5 @@
+<a href="javascript:alert('You clicked!')">My link</a>
+<br>
 Create spring boot **notification-service** project as microservice. <br>
 Add below dependencies in your project.
 
