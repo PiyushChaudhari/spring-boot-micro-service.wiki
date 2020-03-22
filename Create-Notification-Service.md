@@ -1,5 +1,4 @@
-<a href="javascript:alert('You clicked!')">My link</a>
-<br>
+[Click me](http://www.google.com){: .btn}<br>
 Create spring boot **notification-service** project as microservice. <br>
 Add below dependencies in your project.
 
